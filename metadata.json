@@ -11,7 +11,9 @@
     ],
     "duration": 4,
     "prerequisites": [
-        "maths-ordinary-differential-equations"
+        "maths-ordinary-differential-equations",
+        "maths-logarithms",
+        "maths-e"
     ],
     "related": [
         "scipy-solving-initial-value-problems"
