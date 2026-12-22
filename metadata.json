@@ -1,22 +1,19 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "Maths: Initial Value Problems",
+    "slug": "maths-initial-value-problems",
+    "description": "Introduces initial value problems as a particular class of Ordinary Differential Equation (ODE) problem.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "maths",
+        "calculus"
     ],
-    "duration": 0,
+    "duration": 4,
     "prerequisites": [
-        "",
-        ""
+        "maths-ordinary-differential-equations"
     ],
     "related": [
-        "",
-        ""
+        "scipy-solving-initial-value-problems"
     ]
 }
